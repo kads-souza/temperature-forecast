@@ -1,0 +1,60 @@
+{
+    "kernel": "poly",
+    "c": 4.903474387262979,
+    "epsilon": 0.2042999427454779,
+    "degree": 6,
+    "coef0": 7.513838036766707,
+    "gamma": "scale",
+    "metrics_by_station": {
+        "Brasília": {
+            "r2": 0.9369,
+            "rmse": 0.5275,
+            "mse": 0.2783
+        },
+        "Fortaleza": {
+            "r2": 0.7216,
+            "rmse": 0.6759,
+            "mse": 0.4568
+        },
+        "Rio de Janeiro (Forte de Copacabana)": {
+            "r2": 0.9506,
+            "rmse": 0.5502,
+            "mse": 0.3027
+        },
+        "Rio de Janeiro (Jacarepaguá)": {
+            "r2": 0.9695,
+            "rmse": 0.5186,
+            "mse": 0.269
+        },
+        "Rio de Janeiro (Marambaia)": {
+            "r2": 0.8709,
+            "rmse": 0.9749,
+            "mse": 0.9504
+        },
+        "Rio de Janeiro (Vila Militar)": {
+            "r2": 0.9186,
+            "rmse": 0.9005,
+            "mse": 0.8108
+        },
+        "Salvador (Parque Zoobotânico Getúlio Vargas)": {
+            "r2": 0.8626,
+            "rmse": 0.5412,
+            "mse": 0.2929
+        },
+        "Salvador (Rádio Farol)": {
+            "r2": 0.9512,
+            "rmse": 0.3404,
+            "mse": 0.1158
+        },
+        "São Paulo (Interlagos)": {
+            "r2": 0.9521,
+            "rmse": 0.7844,
+            "mse": 0.6152
+        },
+        "São Paulo (Mirante)": {
+            "r2": 0.9304,
+            "rmse": 0.9111,
+            "mse": 0.8301
+        }
+    }
+}
