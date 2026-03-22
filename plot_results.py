@@ -13,7 +13,7 @@ SVR_PARAMS_PATH = Path('models/svr/params/svr_params.json')
 LSTM_PARAMS_PATH = Path('models/lstm/params/lstm_params.json')
 OUTPUT_DIR = Path('plots')
 
-DATA_PATH        = Path('datasets/processed/processed_data.csv')
+DATA_PATH = Path('datasets/processed/processed_data.csv')
 SEPARATOR = ';'
 
 COLOR_REAL = '#35b779'

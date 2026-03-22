@@ -24,7 +24,7 @@ from tensorflow.keras.optimizers import Adam
 import warnings
 warnings.filterwarnings('ignore')
 
-DATA_PATH  = Path('datasets/processed/processed_data.csv')
+DATA_PATH = Path('datasets/processed/processed_data.csv')
 OUTPUT_DIR = Path('models/lstm')
 
 TARGET = 'tbseco'
